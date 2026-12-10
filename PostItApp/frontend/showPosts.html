@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Post It App</title>
+        <link href="resource/css/bootstrap.min.css" rel="stylesheet">
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" type="text/css" href="resource/css/w3.css">
+        <link rel="stylesheet" type="text/css" href="resource/css/myFirstWebPage.css">
+    </head>
+
+    
+    
+    <body   style="background-color: cadetblue"  >
+        <div class="w3-margin-right w3-margin-left">
+
+            <div class="row"   style="background-color: bisque;">
+<!--                <div class="col-md-2 w3-display-topleft">-->
+                <div class="col-md-3 w3-right-align">
+
+                    <p class="c_cust_header" > Welcome, Thanks for using this POSTING web site.</p>                     
+                </div>
+<!--                <div class="col-md-8 w3-left-align">-->
+                <div class="col-md-7 ">
+
+                    <h3>Prior posts - newest on top. </h3>
+                </div>
+                <div class="col-md-2 w3-right-align ">
+                    <!--<div class="w3-right-align w3-display-bottomright">-->
+                        <img class="w3-text-white  w3-margin-right"
+                                src="resource\Img\star-transparent.gif"
+                                style="width:50%" alt="Avatar">
+                    <!--</div>-->
+                    <div class="w3-display-bottomright w3-margin-right ">
+                        <a class="c_head w3-text-white w3-right-align ">Star Connect</a>
+                    </div>                    
+                </div>
+
+            </div> 
+
+            <div class="row">
+            <div class="w3-half w3-left" >                 
+
+            <!--<div class="w3-third">-->  
+                <div>
+                    <form class="form-horizontal pre-scrollable-comments" style="width=400;height=100"  id="userComment" >
+
+                        <div class="row">
+                            
+                            <div class="col-md-12">
+                                   
+                                <center>
+                                    Send Comment: <textarea rows="1" cols="40"  id="commentTexts" name="commentTexts" placeholder = "Type in your comment here..." ></textarea> <!-- formatting work as pre --> 
+                                    <input type = "submit" class="crud-btn" id="btnAddComment" onClick="addComment(event)" value = "Submit"/>
+                                    <!--<div class="w3-right">-->
+                                        <input class="crud-btn" type = "button"  id="btnBack" onClick="backToMainPage(event)" value = "Back">
+                                    <!--</div>-->
+                                    
+                                </center>
+                            </div>
+<!--                            <div class="col-md-6">
+                                <input type = "submit" class="crud-btn" id="btnAddComment" onClick="addComment(event)" value = "Submit"/> 
+                            </div>-->
+                    
+                        </div>   
+                        <div>
+                            <p id="outputComments"> </p>
+                        </div>
+<!--                    <div class="row">
+                        <div class="col-md-2" >
+                            <img  src="resource\Img\circle-image-myportpic.png" style="align-self:   auto ;width:100%;height:75%;" alt="Avatar"/> 
+                        </div>
+
+                        <div class="col-md-3" >
+                            <input class="form-control"  id="postRespondent" name="postRespondent" type="text" readonly>	
+                        </div>
+                
+                        <div class="col-md-7">
+                            <textarea class="form-control"  id="postText" name="postText" rows="2" cols="30"  >
+                            </textarea>
+                        </div>
+                    </div> 
+
+                    <div class="row">
+                        <div class="col-md-2" >
+                            <img  src="resource\Img\circle-image-myportpic.png" style="align-self:   auto ;width:100%;height:75%;" alt="Avatar"/> 
+                        </div>
+
+                        <div class="col-md-3" >
+                            <input class="form-control"  id="postRespondent" name="postRespondent" type="text" readonly>	
+                        </div>
+                
+                        <div class="col-md-7">
+                            <textarea class="form-control"  id="postText" name="postText" rows="2" cols="30"  >
+                            </textarea>
+                        </div>
+                    </div> -->
+                    </form>
+                    <p id="outputSum"> </p>
+                    
+                </div> <!-- w3-half w3-left -->                
+            
+              <!--y-->
+                <div class="w3-transparent w3-text-grey my-card-4">
+                    <p id="outputPostResponse"> </p>
+<!-- dynamic from here -->
+                    <div >
+                        
+<!--                        <div class="w3-center">
+                            <img  src="resource\Img\circle-image-myportpic.png" style="width:50%;height:25%;" alt="Avatar">
+                        </div>-->
+                        <center>
+                            
+<!--                            <video id="idVideoPlay" width= "600" height= "300"                                                 
+                                controls poster="http://localhost:3300/WIN_20250130_13_53_17_Pro.mp4" preload="metadata">
+                                <source src="http://localhost:3300/WIN_20250130_13_53_17_Pro.mp4" id="vidSrc" type="video/mp4">
+                                                            Your browser does not support video                        
+                            </video> -->
+                            <video id="idVideoPlay" width= "600" height= "260"                                                 
+                                controls poster="" preload="metadata">
+                                <source src="" id="vidSrc" type="video/mp4">
+                                                            Your browser does not support video                        
+                            </video> 
+                        <!--<div class="w3-display-bottomleft w3-container w3-text-black">-->
+                            <!--<h6><b class="c_head w3-text-white">${post?.title}</b></h6>-->
+<!--                        <div class="row"> 
+
+                            <div class="col-sm-offset-1 col-sm-2">
+                                <input type = "button"  id="btnSave" onClick="ViewSave(event)" value = "Save">                                
+                            </div>
+                            <div class="col-sm-offset-1 col-sm-2">
+                                <input type = "button"  id="btnLike" onClick="addLike(event)" value = "Like">
+                            </div>
+                            <div class="col-sm-offset-1 col-sm-2">
+                                <input type = "button"  id="btnDislike" onClick="addDislike(event)" value = "Dislike">
+                            </div>
+                            <div class="col-sm-offset-1 col-sm-2">
+                                <input type = "button"  id="btnSubscribe" onClick="SubscribeToPost(event)" value = "Subscribe">
+                            </div>
+                            
+  class="crud-btn" 
+                        </div>-->
+
+                            <!--<div class="w3-display-bottomleft w3-container w3-text-black">-->
+                                <!--<h6><b class="c_head w3-text-white">${post?.title}</b></h6>-->
+                                <div class="row"> 
+
+                                    <div class="col-sm-offset-1 col-sm-2">
+                                        <input class="form-control" type = "button"  id="btnSave" onClick="ViewSave(event)" value = "Save">                                
+                                    </div>
+                                    <div class="col-sm-2">
+                                        <input class="form-control" type = "button"  id="btnLike" onClick="addLike(event)" value = "Like">
+                                    </div>
+                                    <div class="col-sm-2">
+                                        <input class="form-control" type = "button"  id="btnDislike" onClick="addDislike(event)" value = "Dislike">
+                                    </div>
+                                    <div class="col-sm-2">
+                                        <input class="form-control" type = "button"  id="btnSubscribe" onClick="SubscribeToPost(event)" value = "Subscribe">
+                                    </div>
+
+                                    <!-- class="crud-btn" -->
+                                </div>
+
+                            <!--</div>-->
+                            <!--</div>-->
+
+
+
+                        </center>
+
+
+
+                        <p id="outputPostVideo"> </p>
+
+                        
+                        
+                        <!--<img src="resource\Img\myPortfolioPic.jpg" style="width:100%" alt="Avatar">-->
+                    </div>
+                    <div class="w3-container ">
+<!--                        <div class="row"> 
+
+                            <div class="col-sm-offset-4 col-sm-2">
+                                <input type = "button"  id="btnView" onClick="ViewPost(event)" value = "View">                                
+                            </div>
+                            <div class="col-sm-2">
+                                <input type = "button"  id="btnLike" onClick="LikePost(event)" value = "Like">
+                            </div>
+                            <div class="col-sm-4">
+                                <input type = "button"  id="btnDislike" onClick="DislikePost(event)" value = "Dislike">
+                            </div>
+  class="crud-btn" 
+                        </div>-->
+                        <p id="outputPostHistory"> </p>
+<!--                        <div class="row"> 
+                            <div class="col-md-12">
+                            <input class="form-control"  id="title" name="title" type="text" size= "20" value="My first web site. " readonly>
+                            </input>
+                                <pre>Name: Rolando              Views:      Liked:       Disliked: 
+Post Date: 2026/07/02       100         100         0   </pre>                            
+                            </div>
+                        </div>-->
+                        
+                    </div>
+                    
+<!-- dynamic to here -->                    
+                    <!--</div>-->
+                    
+                    
+                </div>
+            <!--x-->
+            <!-- End Left Column -->
+                
+            </div>    
+<!--            </div>-->
+            <div class="w3-half pre-scrollable" >  
+                
+                <!--<div class="w3-left-align" style="position: fixed">-->
+                <div class="w3-left-align">
+                    
+
+<!-- 	            <div class="row" id = "clickArea-item" > 
+                        <p id="outputPosts"> </p>
+                        <div class="col-md-4" >                                            
+                            <video id="idVideo" width= "220" height= "150"
+                                controls poster="http://localhost:3300/WIN_20250130_13_53_17_Pro.mp4" preload="metadata">
+                                <source src="http://localhost:3300/WIN_20250130_13_53_17_Pro.mp4" id="vidSrc" type="video/mp4">
+                                    Your browser does not support video                        
+                            </video> 
+                        </div>
+                        <div class="col-md-8" >
+                            <input class="form-control"  id="title" name="title" type="text" size= "20" value="My first web site. " readonly/>
+                            <input class="form-control"  id="btnClick" name="btnClick" type="submit" onClick="loadSelectedPost(event)" size= "20" value="btnClick" />
+                            <button type = "button" class="crud-btn" onClick="loadSelectedPost(event)" id="btnClick" name="btnClick" > btnClick 1 </button>
+                            <pre  >Name: Rolando     
+Post Date: 2026/07/02
+
+Views: 100  Liked: 100  Disliked: 0</pre>                            
+                        </div>
+                    </div>-->
+                    
+                    <p id="outputPostsAndReponses"> </p>
+              
+                </div> 
+                        <!-- comment -->
+            </div> 
+	            
+        </div> <!--class="row"-->
+        <br/>
+        <!--</div>-->
+        
+        <!-- End Page Container -->
+
+       
+        <style >
+            .existing-name {color: #2c3e50; margin-left: 8px; font-size: 0.9em;}
+            .existing-name a {color: #0066cc; text-decoration: none;}            
+            
+            input[type="file"] {
+                position: absolute;
+                opacity: 0;
+                width: 0;
+                height: 0;
+                pointer-events: none;
+            }
+            .file-btn, .crud-btn{
+                display: inline-block;
+                padding: 6px 12px;
+                background: #007bff;
+                color: white;
+                border-radius: 4px;
+                margin-right: 8px;
+                user-select: none;
+                
+            }
+            
+            
+            .file-btn:hover {
+                background: #0056b3;
+            }
+            
+            
+            .crud-btn:hover {
+                background: #0056b3;
+            }
+            .custom-field {
+                
+                padding: 6px 8px;
+                background: #f8f9fa;
+                border: 1px solid #ccc;
+                border-radius: 4px;
+                min-width: 250px;
+            }
+            .clickWrapper {
+                cursor: pointer;
+                user-select: none;
+            }
+            .clickWrapper video{
+                pointer-events: none;
+                
+            }
+            
+            
+            
+            
+             </style>
+
+        <script src="resource/js/jquery.min.js"></script>
+    	<script src="resource/js/bootstrap.min.js"></script>
+	    <script src="resource/js/my_jquery.js"></script>
+        <script src="resource/js/showPost.js"></script>
+
+    </body>
+
+</html>
+
+

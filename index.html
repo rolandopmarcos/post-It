@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Post-It App </title>
+        <link href="resource/css/bootstrap.min.css" rel="stylesheet">
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" type="text/css" href="resource/css/w3.css">
+        <link rel="stylesheet" type="text/css" href="resource/css/myFirstWebPage.css">
+        
+        
+        
+    </head>
+    <body  class="w3-light-grey bg-image imgDessert"  >
+
+        <div class="w3-content bg-headFixed w3-margin-top"   >
+ 
+            <div class="w3-half ">
+                  
+                <div>               
+                    <Center>
+                    <p class="c_cust_header" > Welcome, Thanks for using Post-It App. </p>
+<!--                    <h3>Welcome,   <span class="label label-info">Thanks for viewing my portfolio 2025.</span> </h3>                        
+                        <p > This site has been visited <%= pageCount %> times.</p>-->
+                    </Center>
+                </div>
+            </div>
+            <div class="w3-half ">  
+                <div class="w3-display-topright w3-container w3-text-white">
+                    <div class="w3-display-bottomright w3-margin-right w3-right-align">
+                        <a class="c_head w3-text-white w3-right-align">Star Connect</a>
+                    </div>
+                    <div class="w3-right-align">
+                        <img class="w3-text-white w3-right-align"
+                                src="resource\Img\star-transparent.gif"
+                                style="width:25%" alt="Avatar">
+                    </div>
+                                
+                </div>
+                        
+            </div>
+        </div> 
+ 
+<!--                    <center>-->  
+  
+
+                    <div class="w3-content w3-margin-top w3-margin-bottom w3-margin-left w3-left-align" style="position:  fixed; top: 10%; left: 30%; align-items:  center" >
+                        <h3>Login to App </h3>
+
+<!--                        <div class="row">-->
+ 	                        
+ 	                        <!--<div class="panel-body">--> 
+		                        <form class="form-horizontal"  id="userForm" >
+		                            <div class="form-group">
+			                            <label for="userApp" class="col-lg-4 control-label">Choose App</label>
+			                            <div class="col-lg-8">
+                                                        <select  class="form-control" id="userApp" name="userApp" >
+<!--                                                            <option  value="UseTheApp" >UseTheApp</option>
+                                                            <option  value="PersonApp" >Person Master File</option>
+                                                            <option  value="ThePageBookApp" >ThePageBook App</option>-->
+                                                            <option  value="PostItApp" selected>Post It App</option>
+                                                        </select>
+			                            </div>
+		                            </div>
+
+		                            <div class="form-group">
+			                            <label for="login" class="col-lg-4 control-label">Login</label>
+			                            <div class="col-lg-8">
+				                            <input class="form-control" id="login" name="login" placeholder="Login" type="text">
+				                            <p class="help-block">Enter email (example@domain.com)</p>
+			                            </div>
+		                            </div>
+		                            <div class="form-group">
+			                            <label for="password" class="col-lg-4 control-label">Password</label>
+			                            <div class="col-lg-8">
+				                            <input class="form-control"  id="password" name="password" placeholder="Password" type="password">
+			                            </div>
+		                            </div>
+<!--		                            <div class="form-group">
+		                                <div class="col-lg-offset-4 col-lg-8">
+			                                <div class="checkbox">
+				                            <label>
+					                        <input type="checkbox"> Remember me
+				                            </label>
+			                                </div>
+		                                </div>
+		                            </div>-->
+		                            <div class="form-group">
+			                            <div class="col-lg-offset-4 col-lg-8">
+			                                <button type="submit" id="b_danger" name="b_danger" onClick="validateLogin(event)" class="btn btn-danger" > Submit</button>
+                                            
+			                            </div>
+		                            </div>
+		                            <div class="form-group">
+			                            <div class="col-lg-offset-4 col-lg-8">
+			                                <button type="button" id="b_info" class="btn btn-info" >Edit/View My Account</button>
+			                            </div>
+		                            </div>
+                                            
+		                            <div class="form-group">
+			                            <div class="col-lg-offset-4 col-lg-8">
+			                                <button type="button" id="b_primary" class="btn btn-primary" >Create New Account</button>
+			                            </div>
+		                            </div>
+
+                                            <div class="form-group" >
+			                            <div class="col-lg-offset-4 col-lg-8">
+                                                        <p id="result" > </p>
+			                            </div>
+                                                
+                                            </div>
+                                            
+                                            
+
+		                        </form>
+
+                                
+                                
+                                
+                                
+                    </div> 
+                    <div class="form-group " >
+                        <div class="col-lg-offset-5 col-lg-9">                                                
+                            <a href="#sendMail" data-toggle="modal" 
+                                class="btn btn-warning " 
+                                style="position: fixed;
+                                font-style:normal; font-size:medium; 
+                                color : red;" >
+                                Send me Email 
+                            </a> 
+                            <div aria-hidden="true" role="dialog" tabindex="-1"  id="sendMail" class="modal fade">            
+                            <!--tabindex="-1"-->
+                            <div class="modal-dialog">
+                                <div class="modal-content">
+                                    <div class="modal-header">
+                                            <button aria-hidden="true" data-dismiss="modal" class="close" type="button">&times;</button>
+                                            <h4 class="modal-title" >Send me Email </h4>
+                                    </div>
+                                    <div class="modal-body">
+                                        <!--actual form--> 
+                                        <form id=sendMailForm    method="get">
+                                            <!--action="SendMailPage.html"-->
+                                            <div class="form-group">
+                                                <label for="inputEmail">Email address</label>
+                                                <input class="form-control" id="inputEmail" placeholder="Enter email" type="email" name="email" 
+                                                       value="rolandopmarcos@gmail.com"  readonly = "readonly">
+                                                <!--<input id="h_inputEmail" type="hidden" name="h_email">-->
+                                                
+                                            </div>
+                                            <div class="form-group">
+<!--                                                <label for="inputFile">File input</label>
+                                                <input id="inputFile" type="file" name="file">-->
+                                                <!--<input id="h_inputFile" type="hidden" name="h_file">-->
+                                                <label for="inputSubject">Subject</label>
+                                                <input class="form-control" id="inputSubject" name="subject" value="Viewed your Portfolio page.">
+                                                
+                                                <p class="help-block">Type your message here.</p>
+                                                <textarea id="inputBody" rows="5" cols="70" name="body"></textarea>
+                                                <!--<input id="h_inputBody" type="hidden" name="h_body">-->
+                                            </div>
+                                            
+<!--                                            <div class="checkbox">
+                                                <label>
+                                                    <input type="checkbox"> Check me out
+                                                </label>
+                                            </div>-->
+                                            <button type= "submit"  onclick="sendMail();" class="btn btn-default">Submit</button>
+                                        </form>
+                                                         <!--actual form ends--> 
+                                    </div>
+                                </div>
+                            </div>
+                            </div>
+                        </div>
+                    </div>
+
+
+
+<!--        <div class="footer">
+            <center>
+                <p>Thanks for visiting my portfolio page.</p>
+            </center>
+
+            Copyright @ 2026
+         End Page Container 
+        </div>-->
+<!--    <script src="asset/js/jquery-3.3.1.min.js"></script>
+        <script src="asset/js/bootstrap.min.js"></script>    -->
+        <script src="resource/js/myFirstWebPage.js"></script>    
+        <script src="resource/js/jquery.min.js"></script>
+	<script src="resource/js/bootstrap.min.js"></script>
+	<!--<script src="resource/js/my_jquery.js"></script>-->
+  	<script src="resource/js/master.js"></script>
+    
+    </body>
+</html>
+
+

@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Post It App</title>
+        <link href="resource/css/bootstrap.min.css" rel="stylesheet">
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" type="text/css" href="resource/css/w3.css">
+        <link rel="stylesheet" type="text/css" href="resource/css/myFirstWebPage.css">
+        
+        
+        
+    </head>
+
+    <body   style="background-color: cadetblue"  >
+        <div class="w3-margin-right w3-margin-left">  
+
+            <div class="row"   style="background-color: bisque;">
+<!--                <div class="col-md-2 w3-display-topleft">-->
+                <div class="col-md-3 w3-right-align">
+
+                    <p class="c_cust_header" > Welcome, Thanks for using this POSTING web site.</p>                     
+                </div>
+<!--                <div class="col-md-8 w3-left-align">-->
+                <div class="col-md-7 ">
+
+                    <h3>Prior posts - newest on top. </h3>
+                </div>
+                <div class="col-md-2 w3-right-align ">
+                    <!--<div class="w3-right-align w3-display-bottomright">-->
+                        <img class="w3-text-white  w3-margin-right"
+                                src="resource\Img\star-transparent.gif"
+                                style="width:50%" alt="Avatar">
+                    <!--</div>-->
+                    <div class="w3-display-bottomright w3-margin-right ">
+                        <a class="c_head w3-text-white w3-right-align ">Star Connect</a>
+                    </div>                    
+
+
+                </div>
+
+            </div> 
+
+            <div class="row">
+            <div class="w3-quarter w3-left">                 
+                <form>
+                <div class="w3-transparent w3-text-grey ">
+                    <div class="w3-display-container">
+                        
+                        <div class="w3-left">
+                            <img  src="resource\Img\circle-image-myportpic.png" id="userIdPic" name="userIdPic" style="width:74%;height:100%;" alt="Avatar"><br>
+                            <label for="name">Name : </label> <br>
+                            <div class="row">
+                                <div class="col-md-4" >
+                                        <input type = "text" id="name" name = "name" size="10"/> 
+                                   
+                                </div>
+                                <div class="col-md-6" >
+                                     <input type = "text" id="userId" name = "userId" size="10"/> 
+                                </div>
+
+<!--                               <div class="col-md-2" >
+                                   <input type = "button" class="crud-btn" id="btnPageUp" onClick="pageUp(event)" value = "Page Up ">
+                                </div>-->
+
+                                
+                            </div> 
+                        </div><br>
+                    </div>
+                </div>
+
+                <div class="form-group">    
+            
+                <select id="postType" name="postType">
+                <option value="Gen" selected>General</option>
+                <option value="Announce" >Announcement</option>
+                <option value="Greet" >Greeting</option>
+                <option value="Note" >Note/FYI</option>
+                <option value="Commend" >Commendation</option>
+                <option value="Warn" >Warning</option>
+                <option value="Remind" >Reminder</option>
+                <option value="News" >News</option>
+                <option value="Entertain" >Entertainment</option>
+                <option value="Recommend" >Recommendation</option>
+                
+                
+                </select>
+                <select id="postClass" name="postClass">
+                <option value="Normal" selected>Normal</option>                                       
+                <option value="Event" >Event</option>                    
+                <option value="Film" >Film</option>
+                <option value="Game" >Game</option>               
+                <option value="Live" >Live post</option>
+                <option value="Music" >Music</option>
+                <option value="Short" >Short Story</option>
+                <option value="Vlog" >Video log</option>
+                </select><br>
+                
+                Title : <br><input type = "text" id="title" name = "title" size="25" placeholder="Title texts ..."/> <br>
+                <!--Post text area: <br>-->
+                
+                
+                <textarea rows="12" cols="27" id="texts" name="texts" placeholder="Type your new post here..."></textarea> <!-- formatting work as pre --> <br>
+                <input type = "button" class="crud-btn" id="btnAddPost" onClick="addPost(event)" value = "Submit">
+                </div>        
+                <div class="form-group">
+                    <h4>File Upload:</h4>
+                    <!--class="file-field-wrapper"-->
+                    <div >
+                        <div style="margin: 10px 0;">
+                            <input type="file" id="file" name="file" accept=".pdf,.doc,.docx" size="30">
+                            <label for= "file" class="file-btn"> Select File: </label>
+                            <input type="text" id="fileName" name="fileName" class="custom-field" placeholder="No file name selected" readonly size="30">
+
+                            <span id="file-display" class="existing-name"> </span>
+                            <input type="hidden" id="existing-file-name" name="existing-file-name" />
+                            <input type="hidden" id="existing-file-path" name="existing-file-path" />
+                            <input type="hidden" id="existing-file-original" name="existing-file-original" />
+                            <input type="hidden" id="existing-file-url" name="existing-file-url" />            
+                        </div>
+
+                        <div style="margin: 10px 0;">
+                            <input type="file" id="fileImg" name="fileImg" accept="image/*" size="30">
+                            <label for= "fileImg" class="file-btn"> Select Image: </label>
+                            <input type="text" id="fileImgName" name="fileImgName" class="custom-field" placeholder="No image file name selected" readonly size="30">
+
+                            <span id="fileImg-display" class="existing-name"> </span>
+                            <input type="hidden" id="existing-fileImg-name" name="existing-fileImg-name" />
+                            <input type="hidden" id="existing-fileImg-path" name="existing-fileImg-path" />
+                            <input type="hidden" id="existing-fileImg-original" name="existing-fileImg-original" />
+                            <input type="hidden" id="existing-fileImg-url" name="existing-fileImg-url" />            
+                        </div>
+                
+                        <div style="margin: 10px 0;">
+                            <input type="file" id="fileVideo" name="fileVideo" accept="video/*" size="30">
+                            <label for= "fileVideo" class="file-btn"> Select Video: </label>
+                            <input type="text" id="fileVideoName" name="fileVideoName" class="custom-field" placeholder="No video file name selected" readonly size="30">
+
+                            <span id="fileVideo-display" class="existing-name"> </span>
+                            <input type="hidden" id="existing-fileVideo-name" name="existing-fileVideo-name" />
+                            <input type="hidden" id="existing-fileVideo-path" name="existing-fileVideo-path" />
+                            <input type="hidden" id="existing-fileVideo-original" name="existing-fileVideo-original" />
+                            <input type="hidden" id="existing-fileVideo-url" name="existing-fileVideo-url" />            
+                        </div>
+                        <div style="margin: 10px 0;background-color:  dodgerblue">
+                            <label for= "urlLink" style="color: white"> Share Link: </label>
+                            <input type="text" id="urlLink" name="urlLink" class="custom-field" placeholder="http://domainmname.com" size="30">
+
+                        </div>
+
+                    </div><!-- comment -->
+                    <p id="outputPost"> </p>
+
+                </div><!-- class="form-group" -->
+                </form>
+            </div> <!-- class="w3-quarter w3-left" -->                
+                <!-- End Left Column -->
+                
+                
+<!--            </div>-->
+            <div class="w3-threequarter ">  
+                
+                <!--<div class="w3-left-align" style="position: fixed">-->
+                <div class="w3-left-align">
+                    <div class="row w3-margin-right">
+ 	                <div class="panel-body"> 
+		            <form class="form-horizontal pre-scrollable"  id="userForm" style="width=600;height=1200" >
+                                    <div class="form-group">
+                                        <div class="col-md-12">                                   
+                                            <center>
+                                            <input class="searchTitle w3-dropdown-hover" type = "text"  id="searchTitle" size="70" name="searchTitle">                                            
+                                            <input type = "submit" class="crud-btn" id="btnSearch" onClick="searchPosts(event)" value = "Search"/>
+                                            <input class="crud-btn" type = "button"  id="btnBack" onClick="backToMainPage(event)" value = "Back ">
+
+                                            </center>
+                                        </div>
+                                    </div>
+                                        
+
+                                    <div class="form-group">
+                                       <div class="  w3-container  progress-bar-striped pre-scrollable-postTypeSelect" style="border: 1px solid;border-radius: 4px;">
+                                           <div class="col-md-10 w3-left-align w3-text-white"  >                                
+<!--                                                <img class="w3-text-white w3-right-align" 
+                                                src="resource\Img\star-transparent.gif" 
+                                                style="width:10%" alt="Avatar"> -->
+                                                <!--<div class="col-md-12">-->
+                                                <div class="col-md-12 w3-left-align w3-text-white"  >
+                                               
+                                                    <div class="col-md-2 w3-left-align w3-text-white"   >
+                                                        <input class="crud-btn btnType" type = "button"  id="btnAll"  size="20" style="background-color:#400;" value = "All          ">
+                                                    </div>
+                                                    <div class="col-md-2 w3-left-align w3-text-white"  >
+                                                
+                                                        <input class="crud-btn btnType " type = "button"  id="btnGen"  style="background-color:blueviolet;"  value = "General   ">
+                                                    </div>
+                                                    <div class="col-md-2 w3-left-align w3-text-white"  >
+                                                        
+                                                        <input class="crud-btn btnType" type = "button"  id="btnAnnounce"  style="background-color:red;"  value = "Announcement">
+                                                    </div>
+                                                
+                                                    <div class="col-md-2 w3-left-align w3-text-white"  >
+                                                        <input class="crud-btn btnType" type = "button"  id="btnGreet"  style="background-color:orange" value = "Greeting       ">
+                                                    </div>
+                                                
+                                                    <div class="col-md-2 w3-left-align w3-text-white"  >
+                                                        <input class="crud-btn btnType" type = "button"  id="btnNote"  style="background-color:#cccc00" value = "Note/FYI        ">
+                                                    </div>
+                                                
+                                                    <div class="col-md-2 w3-left-align w3-text-white"  >
+                                                
+                                                        <input class="crud-btn btnType" type = "button"  id="btnCommend"  style="background-color:violet;" value = "Commendation  ">
+                                                    </div>
+                                                    
+                                                    
+                                               </div>
+                                                
+                                               <div class="col-md-12 w3-left-align w3-text-white"  >
+                                                
+                                                    <div class="col-md-2 w3-left-align w3-text-white"  >
+                                                
+                                                        <input class="crud-btn btnType" type = "button"  id="btnWarn"  style="background-color:green;" value = "Warning">
+                                                    </div>
+                                                
+                                                    <div class="col-md-2 w3-left-align w3-text-white"  >
+                                                
+                                                        <input class="crud-btn btnType" type = "button"  id="btnRemind"  style="background-color:indigo" value = "Reminder">
+                                                    </div>
+                                                
+                                                   
+                                                    <div class="col-md-2 w3-left-align w3-text-white"  >
+                                                
+                                                        <input class="crud-btn btnType" type = "button"  id="btnReommend"  style="background-color:cyan;" value = "Reommendation">
+                                                    </div>
+                                                   
+                                                
+                                                    <div class="col-md-2 w3-left-align w3-text-white"  >
+                                                
+                                                        <input class="crud-btn btnType" type = "button"  id="btnEntertain"  style="background-color:cadetblue;" value = "Entertaimemt">
+                                                    </div>
+                                                    <div class="col-md-2 w3-left-align w3-text-white"  >
+
+                                                        <input class="crud-btn btnType" type = "button"  id="btnNews"  style="background-color:blue;" value = "News      ">
+                                                    </div>
+                                                   
+                                                
+
+<!--                                                    <div class="col-md-2 w3-left-align w3-text-white"  >
+                                                
+                                                        <input class="crud-btn" type = "button"  id="btn" onClick="backToMainPage(event)" style="background-color:cyan;" value = "Reommendation">
+                                                    </div>-->
+                                           </div>
+
+
+                                           </div>
+                                           <div class="col-md-2 w3-right-align"  >
+                                               
+                                                <select class="form-control" id="filterType" name="filterType">
+                                                    <option value="All" selected>All          </option>                                       
+                                                    <option value="Normal" >Normal</option>
+                                                    <option value="Event" >Event</option>                    
+                                                    <option value="Film" >Film</option>
+                                                    <option value="Game" >Game</option>               
+                                                    <option value="Live" >Live post</option>
+                                                    <option value="Music" >Music</option>
+                                                    <option value="Short" >Short Story</option>
+                                                    <option value="Vlog" >Video log</option>
+                                                </select>
+                                               
+                                           </div>
+                                           
+                                           
+                                           
+<!--                                            <div class="w3-display-bottomright w3-margin-right w3-right-align">
+                                                <a class="c_head w3-text-white w3-right-align">Star Connect</a>
+                                            </div>-->
+                                        </div>
+                                      
+                                        
+<!--			                <div class="col-md-3 control-label">
+                                            Post Date
+			                </div>
+			                <div class="col-md-1 control-label">
+                                            User
+			                </div>
+                                        
+			                <div class="col-md-2 control-label">
+                                            Name
+			                </div>
+			                <div class="col-md-4 control-label">
+                                            Post text
+			                </div>
+			                <div class="col-md-2 control-label" >
+                                            Post Image
+			                </div>-->
+<!--			                <div class="col-md-2 control-label">
+                                            Post Video
+			                </div>-->
+                                        
+		                    </div>
+                                    <div class="form-group">
+                                        <div class="col-md-12">                                   
+                                    </div>
+                                        <p id="outputPosts"> </p>
+                                        
+
+		            </form>
+	                <hr>
+                        </div> 
+                        <!-- comment -->
+                </div> 
+	            
+                </div>
+                <br/><br/>
+            </div>  <!--<div class="w3-threequarter ">-->
+            </div> <!--class="row"-->
+        <br/>
+        </div>
+        
+        <!-- End Page Container -->
+
+       
+        <style >
+            .existing-name {color: #2c3e50; margin-left: 8px; font-size: 0.9em;}
+            .existing-name a {color: #0066cc; text-decoration: none;}            
+            
+            input[type="file"] {
+                position: absolute;
+                opacity: 0;
+                width: 0;
+                height: 0;
+                pointer-events: none;
+            }
+            .file-btn, .crud-btn{
+                display: inline-block;
+                padding: 6px 12px;
+                background: #007bff;
+                color: white;
+                border-radius: 4px;
+                margin-right: 8px;
+                user-select: none;
+                
+            }
+            
+            
+            .file-btn:hover {
+                background: #0056b3;
+            }
+            
+            
+            .crud-btn:hover {
+                background: #0056b3;
+            }
+            .custom-field {
+                
+                padding: 6px 8px;
+                background: #f8f9fa;
+                border: 1px solid #ccc;
+                border-radius: 4px;
+                min-width: 250px;
+            }
+            
+            
+             </style>
+
+        <script src="resource/js/jquery.min.js"></script>
+    	<script src="resource/js/bootstrap.min.js"></script>
+        <script src="resource/js/my_jquery.js"></script>
+        <script src="resource/js/postIt.js"></script>
+  
+    </body>
+
+</html>
+
+
