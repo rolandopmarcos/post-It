@@ -8,7 +8,7 @@ const fs = require('fs').promises;
 const url = require('url');
 
 
-const BACKEND_URL_USER = "http://localhost:3100";
+const BACKEND_URL_USER = "http://localhost:3001";
 
 const app = express();
 //const PORT = 3003;
@@ -33,7 +33,8 @@ console.log('__dirname ' + __dirname);
 //const filePath = BACKEND_URL_USER + '/filerecs/user/userfile.json';
 //const filePath = path.join(`${BACKEND_URL_USER}`, 'filerecs','user','userfile.json');
 
-const filePath = "E:/loginpageusetheapp.git/backend/filerecs/user/userfile.json";
+//const filePath = "E:/loginpageusetheapp.git/backend/filerecs/user/userfile.json";
+const filePath = path.join(__dirname, 'backend', 'filerecs','user','userfile.json');
 
 console.log('filePath ' + filePath);
 
