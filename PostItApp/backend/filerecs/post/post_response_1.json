@@ -1,0 +1,75 @@
+{
+  "1": {
+    "postBy": "RolandoM",
+    "title": "Post-IT App - posting page",
+    "timestamp": 1795088682483,
+    "dateCreated": "2026-11-19T11:44:42.483Z",
+    "vidSrc": "../uploads/1795088682345-WIN_20250414_16_40_12_Pro.mp4",
+    "responses": {
+      "comments": [
+        {
+          "commentId": 1,
+          "user": "2026-1",
+          "timestamp": 1795088682483,
+          "dateCreated": "2026-11-19T11:44:42.483Z",
+          "texts": "This is justva test video attachment. None so much yet relevance."
+        },
+        {
+          "commentId": 3,
+          "user": "2026-2",
+          "timestamp": 1795088682483,
+          "dateCreated": "2026-11-19T11:44:42.483Z",
+          "texts": "just testing comment module"
+        },
+        {
+          "commentId": 11,
+          "user": "2026-1450",
+          "timestamp": "1795088682483",
+          "dateCreated": "2026-11-19T11:44:42.483Z",
+          "texts": "Type in your comment here..."
+        },
+        {
+          "commentId": 12,
+          "user": "2026-1450",
+          "timestamp": "1795088682483",
+          "dateCreated": "2026-11-19T11:44:42.483Z",
+          "texts": "last test for comment post"
+        }
+      ],
+      "views": [
+        {
+          "user": "2026-1",
+          "viewId": 2,
+          "timestamp": 1795088866530,
+          "dateCreated": "2026-11-19T11:47:46.530Z"
+        },
+        {
+          "user": "2026-1",
+          "viewId": 4,
+          "timestamp": 1795096031743,
+          "dateCreated": "2026-11-19T13:47:11.743Z"
+        },
+        {
+          "user": "2026-1450",
+          "viewId": 9,
+          "timestamp": 1795564393424,
+          "dateCreated": "2026-11-24T23:53:13.424Z"
+        },
+        {
+          "user": "2026-1450",
+          "viewId": 10,
+          "timestamp": 1795564409263,
+          "dateCreated": "2026-11-24T23:53:29.263Z"
+        },
+        {
+          "user": "PM3",
+          "viewId": 15,
+          "timestamp": 1795816588760,
+          "dateCreated": "2026-11-27T21:56:28.760Z"
+        }
+      ],
+      "likes": [],
+      "dislikes": []
+    }
+  }
+}

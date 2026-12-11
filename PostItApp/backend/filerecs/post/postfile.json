@@ -1,0 +1,590 @@
+{
+  "1": {
+    "postType": "Gen",
+    "postClass": "Normal",
+    "name": "RolandoM",
+    "userId": "2026-1",
+    "userIdPic": "http://localhost:3100/uploads/1795088150025-circle-image-myportpic.png",
+    "title": "Post-IT App - posting page",
+    "texts": "People. If you happen to know and learn this POST page i have just developed for all and anyone who will want and enjoy use it. Welcome. Please send me an email if you find some problems using it. Just click the Send me email button in the Login page. \r\nThanks very much. \r\n\r\n                ",
+    "file": "undefined",
+    "id": 1,
+    "timestamp": 1795088682483,
+    "dateCreated": "2026-11-19T11:44:42.483Z",
+    "files": {
+      "file": null,
+      "fileImg": {
+        "originalname": "WIN_20250204_13_52_34_Pro.jpg",
+        "filename": "1795088682343-WIN_20250204_13_52_34_Pro.jpg",
+        "path": "../uploads/1795088682343-WIN_20250204_13_52_34_Pro.jpg",
+        "size": 72983,
+        "type": "image/jpeg"
+      },
+      "fileVideo": {
+        "originalname": "WIN_20250414_16_40_12_Pro.mp4",
+        "filename": "1795088682345-WIN_20250414_16_40_12_Pro.mp4",
+        "path": "../uploads/1795088682345-WIN_20250414_16_40_12_Pro.mp4",
+        "size": 12134185,
+        "type": "video/mp4"
+      }
+    }
+  },
+  "2": {
+    "postType": "Gen",
+    "postClass": "Normal",
+    "name": "Elisa",
+    "userId": "2026-2",
+    "userIdPic": "http://localhost:3100/uploads/1795093894125-id_pic_1.jpg",
+    "title": "Post test - revised",
+    "texts": "did some changes in the user pic and screen display.",
+    "file": "undefined",
+    "id": 2,
+    "timestamp": 1795095865782,
+    "dateCreated": "2026-11-19T13:44:25.782Z",
+    "files": {
+      "file": null,
+      "fileImg": {
+        "originalname": "mdnlogo.png.webp",
+        "filename": "1795095865724-mdnlogo.png.webp",
+        "path": "../uploads/1795095865724-mdnlogo.png.webp",
+        "size": 2996,
+        "type": "image/webp"
+      },
+      "fileVideo": {
+        "originalname": "WIN_20250130_13_16_59_Pro.mp4",
+        "filename": "1795095865724-WIN_20250130_13_16_59_Pro.mp4",
+        "path": "../uploads/1795095865724-WIN_20250130_13_16_59_Pro.mp4",
+        "size": 5141314,
+        "type": "video/mp4"
+      }
+    }
+  },
+  "3": {
+    "postType": "Gen",
+    "postClass": "Normal",
+    "name": "RolandoM",
+    "userId": "2026-1",
+    "userIdPic": "http://localhost:3100/uploads/1795088150025-circle-image-myportpic.png",
+    "title": "Long texts test",
+    "texts": "People. If you happen to know and learn this POST page i have just developed for all and anyone who will want and enjoy use it. Welcome. Please send me an email if you find some problems using it. Just click the Send me email button in the Login page. \r\nThanks very much. \r\n\r\n                \r\n People. If you happen to know and learn this POST page i have just developed for all and anyone who will want and enjoy use it. Welcome. Please send me an email if you find some problems using it. Just click the Send me email button in the Login page. \r\nThanks very much. \r\n\r\n                \r\n People. If you happen to know and learn this POST page i have just developed for all and anyone who will want and enjoy use it. Welcome. Please send me an email if you find some problems using it. Just click the Send me email button in the Login page. \r\nThanks very much. \r\n\r\n                \r\n                                            ",
+    "file": "undefined",
+    "fileVideo": "undefined",
+    "id": 3,
+    "timestamp": 1795154211370,
+    "dateCreated": "2026-11-20T05:56:51.370Z",
+    "files": {
+      "file": null,
+      "fileImg": {
+        "originalname": "id_pic_white.jpg.png",
+        "filename": "1795154211339-id_pic_white.jpg.png",
+        "path": "../uploads/1795154211339-id_pic_white.jpg.png",
+        "size": 2482048,
+        "type": "image/png"
+      },
+      "fileVideo": null
+    }
+  },
+  "4": {
+    "postType": "Gen",
+    "postClass": "Normal",
+    "name": "Elisa",
+    "userId": "2026-2",
+    "userIdPic": "http://localhost:3100/uploads/1795093894125-id_pic_1.jpg",
+    "title": "Post test for idpc",
+    "texts": "added to addpost route",
+    "file": "undefined",
+    "fileVideo": "undefined",
+    "id": 4,
+    "timestamp": 1795166772342,
+    "dateCreated": "2026-11-20T09:26:12.342Z",
+    "files": {
+      "file": null,
+      "fileImg": {
+        "originalname": "id_pic_white_glass.png",
+        "filename": "1795166772315-id_pic_white_glass.png",
+        "path": "../uploads/1795166772315-id_pic_white_glass.png",
+        "size": 1821634,
+        "type": "image/png"
+      },
+      "fileVideo": null
+    }
+  },
+  "9": {
+    "postType": "Gen",
+    "postClass": "Normal",
+    "name": "Elisa",
+    "userId": "2026-2",
+    "userIdPic": "http://localhost:3100/uploads/1795093894125-id_pic_1.jpg",
+    "title": "last test for useridpic",
+    "texts": "last test for useridpic",
+    "file": "undefined",
+    "fileVideo": "undefined",
+    "id": 9,
+    "timestamp": 1795168386947,
+    "dateCreated": "2026-11-20T09:53:06.947Z",
+    "files": {
+      "file": null,
+      "fileImg": {
+        "originalname": "id_pic_white_glass.png",
+        "filename": "1795168386917-id_pic_white_glass.png",
+        "path": "../uploads/1795168386917-id_pic_white_glass.png",
+        "size": 1821634,
+        "type": "image/png"
+      },
+      "fileVideo": null
+    }
+  },
+  "10": {
+    "postType": "Gen",
+    "postClass": "Normal",
+    "name": "Elisa",
+    "userId": "2026-2",
+    "userIdPic": "http://localhost:3100/uploads/1795093894125-id_pic_1.jpg",
+    "title": "last test for useridpic",
+    "texts": "last test for useridpic",
+    "file": "undefined",
+    "fileVideo": "undefined",
+    "id": 10,
+    "timestamp": 1795168482449,
+    "dateCreated": "2026-11-20T09:54:42.449Z",
+    "files": {
+      "file": null,
+      "fileImg": {
+        "originalname": "id_pic_red_sketch.jpg",
+        "filename": "1795168482437-id_pic_red_sketch.jpg",
+        "path": "../uploads/1795168482437-id_pic_red_sketch.jpg",
+        "size": 359639,
+        "type": "image/jpeg"
+      },
+      "fileVideo": null
+    }
+  },
+  "11": {
+    "postType": "Gen",
+    "postClass": "Normal",
+    "name": "RolandoM",
+    "userId": "2026-1",
+    "userIdPic": "http://localhost:3100/uploads/1795088150025-circle-image-myportpic.png",
+    "title": "last test for useridpic",
+    "texts": "last test for useridpic",
+    "file": "undefined",
+    "id": 11,
+    "timestamp": 1795168572246,
+    "dateCreated": "2026-11-20T09:56:12.246Z",
+    "files": {
+      "file": null,
+      "fileImg": {
+        "originalname": "id_pic_red_sketch_2.jpg",
+        "filename": "1795168571965-id_pic_red_sketch_2.jpg",
+        "path": "../uploads/1795168571965-id_pic_red_sketch_2.jpg",
+        "size": 417069,
+        "type": "image/jpeg"
+      },
+      "fileVideo": {
+        "originalname": "WIN_20250127_17_05_51_Pro.mp4",
+        "filename": "1795168571972-WIN_20250127_17_05_51_Pro.mp4",
+        "path": "../uploads/1795168571972-WIN_20250127_17_05_51_Pro.mp4",
+        "size": 25448565,
+        "type": "video/mp4"
+      }
+    }
+  },
+  "12": {
+    "postType": "Gen",
+    "postClass": "Normal",
+    "name": "RolandoM",
+    "userId": "2026-1",
+    "userIdPic": "http://localhost:3100/uploads/1795088150025-circle-image-myportpic.png",
+    "title": "last test for useridpic",
+    "texts": "last test for useridpic",
+    "file": "undefined",
+    "id": 12,
+    "timestamp": 1795168656400,
+    "dateCreated": "2026-11-20T09:57:36.400Z",
+    "files": {
+      "file": null,
+      "fileImg": {
+        "originalname": "catpic.jpg",
+        "filename": "1795168656381-catpic.jpg",
+        "path": "../uploads/1795168656381-catpic.jpg",
+        "size": 7510,
+        "type": "image/jpeg"
+      },
+      "fileVideo": {
+        "originalname": "WIN_20250130_13_53_17_Pro.mp4",
+        "filename": "1795168656381-WIN_20250130_13_53_17_Pro.mp4",
+        "path": "../uploads/1795168656381-WIN_20250130_13_53_17_Pro.mp4",
+        "size": 967160,
+        "type": "video/mp4"
+      }
+    }
+  },
+  "13": {
+    "postType": "Gen",
+    "postClass": "Normal",
+    "name": "RolandoM",
+    "userId": "2026-1",
+    "userIdPic": "http://localhost:3100/uploads/1795088150025-circle-image-myportpic.png",
+    "title": "last test for useridpic",
+    "texts": "last test for useridpic",
+    "file": "undefined",
+    "id": 13,
+    "timestamp": 1795168676315,
+    "dateCreated": "2026-11-20T09:57:56.315Z",
+    "files": {
+      "file": null,
+      "fileImg": {
+        "originalname": "circle-image-tool-512x512-1777550827756.png",
+        "filename": "1795168676297-circle-image-tool-512x512-1777550827756.png",
+        "path": "../uploads/1795168676297-circle-image-tool-512x512-1777550827756.png",
+        "size": 23289,
+        "type": "image/png"
+      },
+      "fileVideo": {
+        "originalname": "WIN_20250130_13_53_17_Pro.mp4",
+        "filename": "1795168676298-WIN_20250130_13_53_17_Pro.mp4",
+        "path": "../uploads/1795168676298-WIN_20250130_13_53_17_Pro.mp4",
+        "size": 967160,
+        "type": "video/mp4"
+      }
+    }
+  },
+  "14": {
+    "postType": "Greet",
+    "postClass": "Normal",
+    "name": "RolandoM",
+    "userId": "2026-1",
+    "userIdPic": "http://localhost:3100/uploads/1795088150025-circle-image-myportpic.png",
+    "title": "last test for useridpic",
+    "texts": "last test for useridpic",
+    "file": "undefined",
+    "id": 14,
+    "timestamp": 1795168703051,
+    "dateCreated": "2026-11-20T09:58:23.051Z",
+    "files": {
+      "file": null,
+      "fileImg": {
+        "originalname": "cat.webp",
+        "filename": "1795168703034-cat.webp",
+        "path": "../uploads/1795168703034-cat.webp",
+        "size": 5840,
+        "type": "image/webp"
+      },
+      "fileVideo": {
+        "originalname": "WIN_20250130_13_53_17_Pro.mp4",
+        "filename": "1795168703034-WIN_20250130_13_53_17_Pro.mp4",
+        "path": "../uploads/1795168703034-WIN_20250130_13_53_17_Pro.mp4",
+        "size": 967160,
+        "type": "video/mp4"
+      }
+    }
+  },
+  "15": {
+    "name": "RolandoM",
+    "userId": "2026-1",
+    "userIdPic": "http://localhost:3100/uploads/1795088150025-circle-image-myportpic.png",
+    "title": "last test for useridpic",
+    "texts": "last test for useridpic",
+    "file": "undefined",
+    "id": 15,
+    "timestamp": 1795168739507,
+    "dateCreated": "2026-11-20T09:58:59.507Z",
+    "files": {
+      "file": null,
+      "fileImg": {
+        "originalname": "mdnlogo.jpg",
+        "filename": "1795168739489-mdnlogo.jpg",
+        "path": "../uploads/1795168739489-mdnlogo.jpg",
+        "size": 7427,
+        "type": "image/jpeg"
+      },
+      "fileVideo": {
+        "originalname": "WIN_20250130_13_53_17_Pro.mp4",
+        "filename": "1795168739489-WIN_20250130_13_53_17_Pro.mp4",
+        "path": "../uploads/1795168739489-WIN_20250130_13_53_17_Pro.mp4",
+        "size": 967160,
+        "type": "video/mp4"
+      }
+    }
+  },
+  "16": {
+    "postType": "Greet",
+    "postClass": "Normal",
+    "name": "RolandoM",
+    "userId": "2026-1",
+    "userIdPic": "http://localhost:3100/uploads/1795088150025-circle-image-myportpic.png",
+    "title": "last test for useridpic",
+    "texts": "last test for useridpic",
+    "file": "undefined",
+    "id": 16,
+    "timestamp": 1795168767138,
+    "dateCreated": "2026-11-20T09:59:27.138Z",
+    "files": {
+      "file": null,
+      "fileImg": {
+        "originalname": "star-transparent.gif",
+        "filename": "1795168767114-star-transparent.gif",
+        "path": "../uploads/1795168767114-star-transparent.gif",
+        "size": 788745,
+        "type": "image/gif"
+      },
+      "fileVideo": {
+        "originalname": "WIN_20250130_13_53_17_Pro.mp4",
+        "filename": "1795168767123-WIN_20250130_13_53_17_Pro.mp4",
+        "path": "../uploads/1795168767123-WIN_20250130_13_53_17_Pro.mp4",
+        "size": 967160,
+        "type": "video/mp4"
+      }
+    }
+  },
+  "17": {
+    "postType": "Gen",
+    "postClass": "Event",
+    "name": "Elisa",
+    "userId": "2026-2",
+    "userIdPic": "http://localhost:3100/uploads/1795093894125-id_pic_1.jpg",
+    "title": "may i test post for port change",
+    "texts": "may i test post for port change",
+    "file": "undefined",
+    "id": 17,
+    "timestamp": 1795812150297,
+    "dateCreated": "2026-11-27T20:42:30.297Z",
+    "files": {
+      "file": null,
+      "fileImg": {
+        "originalname": "catpic.jpg",
+        "filename": "1795812150279-catpic.jpg",
+        "path": "../uploads/1795812150279-catpic.jpg",
+        "size": 7510,
+        "type": "image/jpeg"
+      },
+      "fileVideo": {
+        "originalname": "WIN_20250130_13_53_17_Pro.mp4",
+        "filename": "1795812150280-WIN_20250130_13_53_17_Pro.mp4",
+        "path": "../uploads/1795812150280-WIN_20250130_13_53_17_Pro.mp4",
+        "size": 967160,
+        "type": "video/mp4"
+      }
+    }
+  },
+  "18": {
+    "postType": "Gen",
+    "postClass": "Event",
+    "name": "Elisa",
+    "userId": "2026-2",
+    "userIdPic": "http://localhost:3100/uploads/1795093894125-id_pic_1.jpg",
+    "title": "just like to test post",
+    "texts": "yes",
+    "file": "undefined",
+    "fileVideo": "undefined",
+    "id": 18,
+    "timestamp": 1795813564378,
+    "dateCreated": "2026-11-27T21:06:04.378Z",
+    "files": {
+      "file": null,
+      "fileImg": {
+        "originalname": "contacts-icon-blueandblack.jpg",
+        "filename": "1795813564372-contacts-icon-blueandblack.jpg",
+        "path": "../uploads/1795813564372-contacts-icon-blueandblack.jpg",
+        "size": 11549,
+        "type": "image/jpeg"
+      },
+      "fileVideo": null
+    }
+  },
+  "19": {
+    "postType": "Gen",
+    "postClass": "Normal",
+    "name": "Elisa",
+    "userId": "2026-4",
+    "userIdPic": "http://localhost:3100/uploads/1795855731040-nanay_id_pic.jpg",
+    "title": "testing",
+    "texts": "judt testing",
+    "file": "undefined",
+    "id": 19,
+    "timestamp": 1796227050977,
+    "dateCreated": "2026-12-02T15:57:30.977Z",
+    "files": {
+      "file": null,
+      "fileImg": {
+        "originalname": "edited_pic_rpm.jpg",
+        "filename": "1796227050955-edited_pic_rpm.jpg",
+        "path": "../uploads/1796227050955-edited_pic_rpm.jpg",
+        "size": 59014,
+        "type": "image/jpeg"
+      },
+      "fileVideo": {
+        "originalname": "WIN_20250130_13_53_17_Pro.mp4",
+        "filename": "1796227050956-WIN_20250130_13_53_17_Pro.mp4",
+        "path": "../uploads/1796227050956-WIN_20250130_13_53_17_Pro.mp4",
+        "size": 967160,
+        "type": "video/mp4"
+      }
+    }
+  },
+  "20": {
+    "name": "Elisa",
+    "userId": "2026-4",
+    "userIdPic": "http://localhost:3100/uploads/1795855731040-nanay_id_pic.jpg",
+    "title": "http://rolandopmarcos.github.io",
+    "texts": "http://rolandopmarcos.github.io",
+    "urlLink": "http://localhost:3000/uploads/1795855731040-nanay_id_pic.jpg",
+    "fileImg": "undefined",
+    "fileVideo": "undefined",
+    "id": 20,
+    "timestamp": 1796624439113,
+    "dateCreated": "2026-12-07T06:20:39.113Z",
+    "files": {
+      "file": {
+        "originalname": "RolandoPMarcosCV2025_Cover_1.0.2.pdf",
+        "filename": "1796624439091-RolandoPMarcosCV2025_Cover_1.0.2.pdf",
+        "path": "../uploads/1796624439091-RolandoPMarcosCV2025_Cover_1.0.2.pdf",
+        "size": 536721,
+        "type": "application/pdf"
+      },
+      "fileImg": null,
+      "fileVideo": null
+    }
+  },
+  "21": {
+    "name": "Elisa",
+    "userId": "2026-4",
+    "userIdPic": "http://localhost:3000/uploads/1795855731040-nanay_id_pic.jpg",
+    "title": "December birthday !",
+    "texts": "Happy birthday celebrators.",
+    "id": 21,
+    "timestamp": 1796646992003,
+    "dateCreated": "2026-12-07T12:36:32.003Z",
+    "files": {
+      "file": {
+        "originalname": "RolandoPMarcosCV2025_Cover_1.0.2.pdf",
+        "filename": "1796646991977-RolandoPMarcosCV2025_Cover_1.0.2.pdf",
+        "path": "../uploads/1796646991977-RolandoPMarcosCV2025_Cover_1.0.2.pdf",
+        "size": 536721,
+        "type": "application/pdf"
+      },
+      "fileImg": {
+        "originalname": "catpic.jpg",
+        "filename": "1796646991988-catpic.jpg",
+        "path": "../uploads/1796646991988-catpic.jpg",
+        "size": 7510,
+        "type": "image/jpeg"
+      },
+      "fileVideo": {
+        "originalname": "WIN_20250130_13_53_17_Pro.mp4",
+        "filename": "1796646991988-WIN_20250130_13_53_17_Pro.mp4",
+        "path": "../uploads/1796646991988-WIN_20250130_13_53_17_Pro.mp4",
+        "size": 967160,
+        "type": "video/mp4"
+      }
+    }
+  },
+  "22": {
+    "name": "Elisa",
+    "userId": "2026-4",
+    "userIdPic": "http://localhost:3100/uploads/1795855731040-nanay_id_pic.jpg",
+    "title": "New Post site. ",
+    "texts": "Try thia new post site. This is cool.\r\nhttp://localhost:3300/",
+    "postType": "News",
+    "postClass": "Normal",
+    "urlLink": "http://localhost:3000/PortfolioPage/index.html",
+    "id": 22,
+    "timestamp": 1796649453207,
+    "dateCreated": "2026-12-07T13:17:33.207Z",
+    "files": {
+      "file": {
+        "originalname": "RolandoPMarcosCV2025_Cover_1.0.2.pdf",
+        "filename": "1796649453171-RolandoPMarcosCV2025_Cover_1.0.2.pdf",
+        "path": "../uploads/1796649453171-RolandoPMarcosCV2025_Cover_1.0.2.pdf",
+        "size": 536721,
+        "type": "application/pdf"
+      },
+      "fileImg": {
+        "originalname": "star-transparent.gif",
+        "filename": "1796649453179-star-transparent.gif",
+        "path": "../uploads/1796649453179-star-transparent.gif",
+        "size": 788745,
+        "type": "image/gif"
+      },
+      "fileVideo": {
+        "originalname": "WIN_20250130_13_53_17_Pro.mp4",
+        "filename": "1796649453191-WIN_20250130_13_53_17_Pro.mp4",
+        "path": "../uploads/1796649453191-WIN_20250130_13_53_17_Pro.mp4",
+        "size": 967160,
+        "type": "video/mp4"
+      }
+    }
+  },
+  "23": {
+    "name": "Elisa",
+    "userId": "2026-4",
+    "userIdPic": "http://localhost:3100/uploads/1795855731040-nanay_id_pic.jpg",
+    "title": "New Post site - http://localhost:3300/",
+    "texts": "Try this new posting site. This one is cool.",
+    "postType": "News",
+    "postClass": "Normal",
+    "urlLink": "http://localhost:3000/PortfolioPage/index.html",
+    "id": 23,
+    "timestamp": 1796650150599,
+    "dateCreated": "2026-12-07T13:29:10.599Z",
+    "files": {
+      "file": {
+        "originalname": "RolandoPMarcosCV2025_Cover_1.0.2.pdf",
+        "filename": "1796650150572-RolandoPMarcosCV2025_Cover_1.0.2.pdf",
+        "path": "../uploads/1796650150572-RolandoPMarcosCV2025_Cover_1.0.2.pdf",
+        "size": 536721,
+        "type": "application/pdf"
+      },
+      "fileImg": {
+        "originalname": "star-transparent.gif",
+        "filename": "1796650150578-star-transparent.gif",
+        "path": "../uploads/1796650150578-star-transparent.gif",
+        "size": 788745,
+        "type": "image/gif"
+      },
+      "fileVideo": {
+        "originalname": "WIN_20250130_13_53_17_Pro.mp4",
+        "filename": "1796650150585-WIN_20250130_13_53_17_Pro.mp4",
+        "path": "../uploads/1796650150585-WIN_20250130_13_53_17_Pro.mp4",
+        "size": 967160,
+        "type": "video/mp4"
+      }
+    }
+  },
+  "24": {
+    "name": "Elisa",
+    "userId": "2026-4",
+    "userIdPic": "http://localhost:3100/uploads/1795855731040-nanay_id_pic.jpg",
+    "title": "New movie to watch for",
+    "texts": "Startrek",
+    "postType": "Gen",
+    "postClass": "Film",
+    "urlLink": "http://localhost:3000/PortfolioPage/index.html",
+    "id": 24,
+    "timestamp": 1796710490797,
+    "dateCreated": "2026-12-08T06:14:50.797Z",
+    "files": {
+      "file": {
+        "originalname": "RolandoPMarcosCV2025_Cover_1.0.2.pdf",
+        "filename": "1796710490767-RolandoPMarcosCV2025_Cover_1.0.2.pdf",
+        "path": "../uploads/1796710490767-RolandoPMarcosCV2025_Cover_1.0.2.pdf",
+        "size": 536721,
+        "type": "application/pdf"
+      },
+      "fileImg": {
+        "originalname": "pq05agaf.png",
+        "filename": "1796710490776-pq05agaf.png",
+        "path": "../uploads/1796710490776-pq05agaf.png",
+        "size": 425703,
+        "type": "image/png"
+      },
+      "fileVideo": {
+        "originalname": "WIN_20250130_13_53_17_Pro.mp4",
+        "filename": "1796710490782-WIN_20250130_13_53_17_Pro.mp4",
+        "path": "../uploads/1796710490782-WIN_20250130_13_53_17_Pro.mp4",
+        "size": 967160,
+        "type": "video/mp4"
+      }
+    }
+  }
+}
