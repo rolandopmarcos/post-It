@@ -1,7 +1,8 @@
     	   //replace eoth your render backend url 
            //const BACKEND_URL = "http://localhost:3000/";
-            const BACKEND_URL = "";
-//          const BACKEND_URL = "https://your-backend-name.onrender.com";
+            //const BACKEND_URL = "";
+            
+          const BACKEND_URL = "https://post-it-hdoy.onrender.com";
 			//const user = document.getElementById("user").value;
             const urlParams = new URLSearchParams(window.location.search);
             let postTexts = urlParams.get('postTexts');            
