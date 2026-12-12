@@ -264,7 +264,10 @@
                 //window.location.href="http://localhost:3300/index.html?userData=" + userJSON; //UseTheApp
 
 //                window.open(`http://localhost:3000/index.html?userData=${userJSON}`,`_self`);
-                window.open(`http://192.168.1.148:3003/index.html`,`_self`);
+                //window.open(`http://192.168.1.148:3003/index.html`,`_self`);
+                window.open(`https://rolandopmarcos.github.io/post-It/index.html`,`_self`);
+
+                
 
             }
 
