@@ -859,7 +859,7 @@ Views:      Liked:      Disliked:    Comments:
                     
                     for (const comment of result.comments || []) {
 //                        const userPic = await getUserPic(comment?.user);
-                        const idPicPath = ` https://userapp-abbe.onrender.com/${comment?.idPic}`;
+                        const idPicPath = `https://userapp-abbe.onrender.com/${comment?.idPic}`;
                         //console.log('idPicPath ' + idPicPath + ' ' + comment?.user);
                             html += 
                             `<div class="form-group">	                        
