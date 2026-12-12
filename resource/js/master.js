@@ -92,9 +92,11 @@
                         if (e !== 'view') {
                             //alert('resultData.userData.buserApp ' + resultData.userData.userApp);
                             
-                            if (resultData.userData.userApp === 'PostItApp')
-                                window.location.href=`http://192.168.1.148:3300/index.html?userData=${userJSON}&src_port=${port}`; //PostItApp
+                            if (resultData.userData.userApp === 'PostItApp') 
+//                                window.location.href=`http://192.168.1.148:3300/index.html?userData=${userJSON}&src_port=${port}`; //PostItApp
+                                window.location.href=`https://postitapp-76uq.onrender.com/index.html?userData=${userJSON}&src_port=${port}`; //PostItApp
                             else if (resultData.userData.userApp === 'UseTheApp')
+//                                window.location.href=`http://192.168.1.148:3100/index.html`; //UseTheApp
                                 window.location.href=`http://192.168.1.148:3100/index.html`; //UseTheApp
                             else if (resultData.userData.userApp === 'ThePageBookApp')
                                 window.location.href=`http://192.168.1.148:3100/frontend/index.html`; //ThePageBook
