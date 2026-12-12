@@ -48,7 +48,7 @@
             nameField.value = user.name;
             userField.value = user.user;
             //userIdPicField.src = 'http://localhost:3100/uploads/' + user.idPic.filename;
-            userIdPicField.src =` https://userapp-abbe.onrender.com/${user.idPic.path}`; //${user.idPic.path}
+            userIdPicField.src =`https://userapp-abbe.onrender.com/${user.idPic.path}`; //${user.idPic.path}
             console.log('userIdPicField.src '+ userIdPicField.src);
             //userIdPicField.src =`/remote-file/${user.idPic.path}`;
             
