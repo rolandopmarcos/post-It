@@ -48,7 +48,7 @@
             nameField.value = user.name;
             userField.value = user.user;
             //userIdPicField.src = 'http://localhost:3100/uploads/' + user.idPic.filename;
-            userIdPicField.src =`http://localhost:3100/${user.idPic.path}`; //${user.idPic.path}
+            userIdPicField.src =` https://userapp-abbe.onrender.com/${user.idPic.path}`; //${user.idPic.path}
             console.log('userIdPicField.src '+ userIdPicField.src);
             //userIdPicField.src =`/remote-file/${user.idPic.path}`;
             
@@ -920,7 +920,7 @@
 //                    alert('resultData.success ' + resultData.success);
 //                    alert('resultData.data.name ' + resultData.data.name + ' ' + resultData.data.userId);
                     if (resultData.success) {
-                        window.location.href=`http://192.168.1.148:3300/index.html?userData=${userJSON}`;
+                        window.location.href=`https://postitapp-76uq.onrender.com/index.html?userData=${userJSON}`;
                        // alert('resultData.data.texts= ' + resultData.data.texts);
                         //resultData.data.texts="";
                         titleField.value = "";

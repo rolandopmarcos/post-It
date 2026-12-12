@@ -859,7 +859,7 @@ Views:      Liked:      Disliked:    Comments:
                     
                     for (const comment of result.comments || []) {
 //                        const userPic = await getUserPic(comment?.user);
-                        const idPicPath = `http://localhost:3100/${comment?.idPic}`;
+                        const idPicPath = ` https://userapp-abbe.onrender.com/${comment?.idPic}`;
                         //console.log('idPicPath ' + idPicPath + ' ' + comment?.user);
                             html += 
                             `<div class="form-group">	                        
@@ -1598,7 +1598,7 @@ Views:      Liked:      Disliked:    Comments:
 //                userJSON = encodeURIComponent(JSON.stringify(resultData.userData));
                 //window.location.href="http://localhost:3300/index.html?userData=" + userJSON; //UseTheApp
 
-                window.open(`http://192.168.1.148:3300/index.html?userData=${userJSON}`,`_self`);
+                window.open(`https://postitapp-76uq.onrender.com/index.html?userData=${userJSON}`,`_self`);
             }
             
             async function addLike(e) {

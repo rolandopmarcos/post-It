@@ -110,7 +110,7 @@
                         }
                          else {
                             // alert(`http://localhost:3100/frontend/viewMyAccount.html?userData=${userJSON}&src_port=${port}`);
-                            document.location.href=`http://localhost:3100/frontend/viewMyAccount.html?userData=${userJSON}&src_port=${port}`; //`frontend/viewMyAccount.html?userData=${userJSON}`; 
+                            document.location.href=` https://userapp-abbe.onrender.com/frontend/viewMyAccount.html?userData=${userJSON}&src_port=${port}`; //`frontend/viewMyAccount.html?userData=${userJSON}`; 
                             //   return;
                         }
 
@@ -151,7 +151,7 @@ $(function() {
         $('#b_primary').on('click', 
 		function(){ 
 //            alert('button clicked 3100');
-                    document.location.href=`http://localhost:3100/createNewAccount.html?&src_port=${port}`;
+                    document.location.href=` https://userapp-abbe.onrender.com/createNewAccount.html?&src_port=${port}`;
                     });
         });
 
