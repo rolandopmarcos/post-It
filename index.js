@@ -11,10 +11,10 @@ const url = require('url');
 const BACKEND_URL_USER = "https://use-theapp.onrender.com"; //"http://localhost:3001";
 
 const app = express();
-//const PORT = 3003;
+const PORT = 3003;
 
-const args = process.argv.slice(2);
-const PORT = args[0] || process.env.PORT || 3303;
+//const args = process.argv.slice(2);
+//const PORT = args[0] || process.env.PORT || 3303;
 
 app.use(cookieParser());
 //var urlencodedParser = bodyParser.urlencoded({ extended: false })
