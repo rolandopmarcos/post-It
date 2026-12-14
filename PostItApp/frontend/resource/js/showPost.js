@@ -1,7 +1,7 @@
     	   //replace eoth your render backend url 
            //const BACKEND_URL = "http://localhost:3000/";
             //const BACKEND_URL = "";
-          const BACKEND_URL = "https://post-it-hdoy.onrender.com";
+          const BACKEND_URL = "https://postitapp-76uq.onrender.com";
 			//const user = document.getElementById("user").value;
             //user detail
             
@@ -859,7 +859,7 @@ Views:      Liked:      Disliked:    Comments:
                     
                     for (const comment of result.comments || []) {
 //                        const userPic = await getUserPic(comment?.user);
-                        const idPicPath = `https://userapp-abbe.onrender.com/${comment?.idPic}`;
+                        const idPicPath = `https://usetheapp.onrender.com/${comment?.idPic}`;
                         //console.log('idPicPath ' + idPicPath + ' ' + comment?.user);
                             html += 
                             `<div class="form-group">	                        

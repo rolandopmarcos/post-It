@@ -2,7 +2,7 @@
            //const BACKEND_URL = "http://localhost:3000/";
             //const BACKEND_URL = "";
             
-          const BACKEND_URL = "https://post-it-hdoy.onrender.com";
+          const BACKEND_URL = "https://postitapp-76uq.onrender.com"; //"https://post-it-hdoy.onrender.com";
 			//const user = document.getElementById("user").value;
             const urlParams = new URLSearchParams(window.location.search);
             let postTexts = urlParams.get('postTexts');            
@@ -48,8 +48,8 @@
             nameField.value = user.name;
             userField.value = user.user;
             //userIdPicField.src = 'http://localhost:3100/uploads/' + user.idPic.filename;
-            userIdPicField.src =`https://userapp-abbe.onrender.com/${user.idPic.path}`; //${user.idPic.path}
-            console.log('userIdPicField.src '+ userIdPicField.src);
+            userIdPicField.src =`https://usetheapp.onrender.com/${user.idPic.path}`; //${user.idPic.path}
+            //console.log('userIdPicField.src '+ userIdPicField.src);
             //userIdPicField.src =`/remote-file/${user.idPic.path}`;
             
             //localhost:3300/uploads/1790737395270-catpic.jpg  ../uploads/1790737395270-catpic.jpg
