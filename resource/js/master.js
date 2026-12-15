@@ -89,7 +89,6 @@
 //  middleName: 'portugal',
 //  lastName: 'marcos'
 //}                        
- alert(`port 1 ${port}`);
                         if (e !== 'view') {
                             //alert('resultData.userData.buserApp ' + resultData.userData.userApp);
                             //alert(`port 1 ${port}`);
