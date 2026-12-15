@@ -22,6 +22,7 @@
                 // Protocol → "http:" or "https:"
                 const protocol = window.location.protocol;
                 //const src_port = src_port_passed;
+                const port_post = 3003;
 
            
           //  alert("values ", appField.value, loginField.value, passwordField.value);
@@ -88,13 +89,13 @@
 //  middleName: 'portugal',
 //  lastName: 'marcos'
 //}                        
-
+ alert(`port 1 ${port}`);
                         if (e !== 'view') {
                             //alert('resultData.userData.buserApp ' + resultData.userData.userApp);
-                            
+                            //alert(`port 1 ${port}`);
                             if (resultData.userData.userApp === 'PostItApp') 
 //                                window.location.href=`http://192.168.1.148:3300/index.html?userData=${userJSON}&src_port=${port}`; //PostItApp
-                                window.location.href=`https://postitapp-76uq.onrender.com/index.html?userData=${userJSON}&src_port=${port}`; //PostItApp
+                                window.location.href=`https://postitapp-76uq.onrender.com/index.html?userData=${userJSON}&src_port=${port_post}`; //PostItApp
                             else if (resultData.userData.userApp === 'UseTheApp')
 //                                window.location.href=`http://192.168.1.148:3100/index.html`; //UseTheApp
                                 window.location.href=`http://192.168.1.148:3100/index.html`; //UseTheApp
@@ -110,7 +111,7 @@
                         }
                          else {
                             // alert(`http://localhost:3100/frontend/viewMyAccount.html?userData=${userJSON}&src_port=${port}`);
-                            document.location.href=`https://usetheapp.onrender.com/frontend/viewMyAccount.html?userData=${userJSON}&src_port=${port}`; //`frontend/viewMyAccount.html?userData=${userJSON}`; 
+                            document.location.href=`https://usetheapp.onrender.com/frontend/viewMyAccount.html?userData=${userJSON}&src_port=${port_post}`; //`frontend/viewMyAccount.html?userData=${userJSON}`; 
                             //   return;
                         }
 
@@ -151,7 +152,7 @@ $(function() {
         $('#b_primary').on('click', 
 		function(){ 
 //            alert('button clicked 3100');
-                    document.location.href=`https://usetheapp.onrender.com/createNewAccount.html?&src_port=${port}`;
+                    document.location.href=`https://usetheapp.onrender.com/createNewAccount.html?&src_port=${port_post}`;
                     });
         });
 
