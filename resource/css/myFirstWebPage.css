@@ -5,6 +5,7 @@
     background-repeat: no-repeat;
     min-height: 100vh; /* Make sure it covers the viewport height */
 }
+.imgDessert { background-image: url("../Img/desert_pic.jpg"); }
 
 /* Remove fixed positioning from the login form container */
 /* This was the main issue causing it to be stuck */
