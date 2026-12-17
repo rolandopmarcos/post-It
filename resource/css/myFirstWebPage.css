@@ -7,6 +7,26 @@
 }
 .imgDessert { background-image: url("../Img/desert_pic.jpg"); }
 
+/* Position text in the middle of the page/image */
+.bg-headFixed {
+  background-color: rgb(0,0,0);  /*Fallback color  */
+  background-color: rgba(0,0,0, 0.4);  /*Black w/opacity/see-through */
+  color: white;
+  font-weight: bold;
+  font-size: 20px; /*80*/
+  border: 10px solid #f1f1f1;
+  position:  static; /*fixed;*/
+  top: 20%;
+  left: 80%;
+  transform: translate(-50%, -50%);
+  z-index: 2;
+  width: 400px;
+  max-width: 500px;
+  padding: 20px;
+  text-align: center;
+}
+
+
 /* Remove fixed positioning from the login form container */
 /* This was the main issue causing it to be stuck */
 .w3-content.w3-margin-top.w3-margin-bottom.w3-margin-left.w3-left-align {
