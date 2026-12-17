@@ -47,13 +47,14 @@
                     <div class="w3-content w3-margin-top w3-margin-bottom w3-margin-left w3-left-align"  >
                         <h3>Login to App </h3>
 
-<!--                        <div class="row">-->
+<!--                        <div class="col-lg-4 col-md-4 col-sm-4 col-xs-4 class="row">-->
  	                        
  	                        <!--<div class="panel-body">--> 
 		                        <form class="form-horizontal"  id="userForm" >
 		                            <div class="form-group">
-			                            <label for="userApp" class="col-lg-4 col-md-4 col-sm-4 col-xs-4 control-label">Choose App</label>
-			                            <div class="col-lg-8 col-md-8 col-sm-8 col-xs-8">
+			                            <label for="userApp"  control-label">Choose App</label>
+			                            <!-- <div class="col-lg-8 col-md-8 col-sm-8 col-xs-8"> -->
+                                        <div>    
                                                         <select  class="form-control" id="userApp" name="userApp" >
 <!--                                                            <option  value="UseTheApp" >UseTheApp</option>
                                                             <option  value="PersonApp" >Person Master File</option>
@@ -64,15 +65,15 @@
 		                            </div>
 
 		                            <div class="form-group">
-			                            <label for="login" class="col-lg-4 col-md-4 col-sm-4 col-xs-4 control-label">Login</label>
-			                            <div class="col-lg-8 col-md-8 col-sm-8 col-xs-8">
+			                            <label for="login" class="control-label">Login</label>
+			                            <div >
 				                            <input class="form-control" id="login" name="login" placeholder="Login" type="text">
 				                            <p class="help-block">Enter email (example@domain.com)</p>
 			                            </div>
 		                            </div>
 		                            <div class="form-group">
-			                            <label for="password" class="col-lg-4 col-md-4 col-sm-4 col-xs-4 control-label">Password</label>
-			                            <div class="col-lg-8 col-md-4 col-sm-4 col-xs-4">
+			                            <label for="password" class="control-label">Password</label>
+			                            <div >
 				                            <input class="form-control"  id="password" name="password" placeholder="Password" type="password">
 			                            </div>
 		                            </div>
@@ -86,37 +87,25 @@
 		                                </div>
 		                            </div>-->
 		                            <div class="form-group">
-			                            <div class="col-lg-offset-4 col-lg-8 
-                                                    col-md-offset-4 col-md-8 
-                                                    col-sm-offset-4 col-sm-8 
-                                                    col-xs-offset-4 col-xs-8 ">
+			                            <div >
 			                                <button type="submit" id="b_danger" name="b_danger" onClick="validateLogin(event)" class="btn btn-danger" > Submit</button>
                                             
 			                            </div>
 		                            </div>
 		                            <div class="form-group">
-			                            <div class="col-lg-offset-4 col-lg-8 
-                                                    col-md-offset-4 col-md-8 
-                                                    col-sm-offset-4 col-sm-8 
-                                                    col-xs-offset-4 col-xs-8 ">
+			                            <div >
 			                                <button type="button" id="b_info" class="btn btn-info" >Edit/View My Account</button>
 			                            </div>
 		                            </div>
                                             
 		                            <div class="form-group">
-			                            <div class="col-lg-offset-4 col-lg-8
-                                                col-md-offset-4 col-md-8 
-                                                    col-sm-offset-4 col-sm-8 
-                                                    col-xs-offset-4 col-xs-8 ">
+			                            <div >
 			                                <button type="button" id="b_primary" class="btn btn-primary" >Create New Account</button>
 			                            </div>
 		                            </div>
 
                                             <div class="form-group" >
-			                            <div class="col-lg-offset-4 col-lg-8
-                                                col-md-offset-4 col-md-8 
-                                                    col-sm-offset-4 col-sm-8 
-                                                    col-xs-offset-4 col-xs-8 ">
+			                            <div >
                                                         <p id="result" > </p>
 			                            </div>
                                                 
